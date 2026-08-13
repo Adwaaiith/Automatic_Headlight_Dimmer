@@ -38,10 +38,10 @@ the presence of oncoming vehicles.
 - Add IoT connectivity for vehicle diagnostics
 - Use machine learning for smarter beam control
 ### Team Members
-- Joseph Mathew
 - Adwaith K
+- Joseph Mathew
 - Athul P
--  Aswinraj
+- Aswinraj
 
 
 
